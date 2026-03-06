@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# virtual environment
+.venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+dataset/
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
